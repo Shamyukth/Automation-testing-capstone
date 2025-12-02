@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Cucumber Suite">
+    <test name="Cucumber Test">
+        <classes>
+            <class name="utilities.ReportGenerator" />
+            <class name="testrunner" />
+        </classes>
+    </test> <!-- Test -->
+    
+</suite> <!-- Suite -->
